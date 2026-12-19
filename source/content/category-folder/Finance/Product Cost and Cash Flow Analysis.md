@@ -3132,8 +3132,6 @@ If only it were so easy to determine the company’s intrinsic value...Yet let's
 
 According to financial theory, the price you would pay today for any investment is just the present value of all future cash flows, discounted by a specified rate of return. In the case of stocks, there are two cash flows to consider:
 
-![Illustration showing the two cash flows from stock](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_50e590eb42864336bb30444b86e9cea1_image.png?expiry=1795883760819&hmac=2X71mrOcHonYvK9WgUlpp2bTNx27q9tqXGzk135WgRk)
-
 **Figure 1.** _Illustration showing the cash flows from stock include 1) the price when you sell and 2) the dividends received._
 
 In this sense, the stock price looks much like how we calculated the value of a bond.
@@ -3158,8 +3156,6 @@ The analysts future estimated stock price a year from now (P1) is estimated to b
 The other critical part is the expected rate of return, r. When we estimate the price we are willing to pay for a share of stock, we implicitly have some rate of return in mind. So, we use that rate of return in our calculations and see if it makes sense or not.
 
 Let’s continue with our example to show what is happening. Here is the cash flow diagram we are interested in, with P0 being the price of the stock we are willing to pay.
-
-![the cash flow diagram we are interested in, with P0 being the price of the stock we are willing to pay.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_170d78e130784fff9b59bc03115ffde5_image.png?expiry=1795883760819&hmac=xLUtFah7IjLX_URpUoK_EiFiYFUmzY7YB6tT6fnbv9s)
 
 **Figure 2.** _A cash flow diagram showing the price of the stock at time = 0, P__0__, the estimated price after one 1, P__1_ _, and the dividend received during year 1, D__1__._
 
@@ -3206,8 +3202,6 @@ Yet let’s say you are a savvy investor that follows the Warren Buffett approac
 
 The basic idea is we never sell the stock, therefore we only have to consider the present value of the dividends, which we assume also go on in perpetuity. The cash flow diagram for that scenario looks like the following:
 
-![A cash flow diagram showing the value of stock going on forever.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_f2c3d222d7bf4a3db9ab407c25e728fe_image.png?expiry=1795883760819&hmac=Rd29VeZItbc3a_uhle1uphQgjDIAZvZvEJsyIi-esD0)
-
 **Figure 3.** _A cash flow diagram showing the value of stock at time = 0, P__0__, given a series of uniform annual dividend payments that go on forever (in perpetuity)._
 
 If all the future dividends are the same, this becomes similar to our bond valuation model – without the redemption part at the very end. It also looks like the equation we used when considering cash flows in perpetuity (from our TVM discussions).
@@ -3242,8 +3236,6 @@ Yet that is not usually the case, at least for most companies. So, let’s see h
 
 Most dividends increase every year - as companies that are still around tend to grow. The cash flows look like the following:
 
-![A cash flow diagram showing the value of stock at time, in perpetuity, growing at rate g.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_250f83f52ca449deba95fc3b7e2fdb02_image.png?expiry=1795883760819&hmac=z9y_bJBfxJY5LcT-AbB-u0WN1fi_V-JpsiOA_oeIENA)
-
 **Figure 4.** _A cash flow diagram showing the value of stock at time = 0, P__0__, given a series of increasing annual dividend payments that go on forever (in perpetuity). In this case, the dividend grows at a rate “g” each year._
 
 In this model, D0 is the dividend paid today, and D1 the expected dividend paid at the end of Year 1. Beyond that time, the dividend increases by an amount (1+g), where g is the growth rate (e.g., 5%, or 0.05 for our calculations).
@@ -3275,8 +3267,6 @@ We did make one simple assumption here. That the dividend growth rate was 10% pe
 ### Example of the Gordon Growth Model from Dr. Readey
 
 The following is an analysis I did several years ago. I went to a company’s financial data and used Excel to plot its dividends from 1996 through 2019. Those are the blue data in the chart below. I then used Excel’s parametric power law fitting function (the red dashed line) which showed the dividend growth rate was about 10.5% per year. From there we can estimate the company’s intrinsic stock price using its dividend one year in the future and our desired rate of return!
-
-![Example graph of how to determine the dividend growth rate for an actual company](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_55e8bf6e380d4742bc8b55819f275914_image.png?expiry=1795883760819&hmac=lChr3To3pQ9zSLvO4ZAXCd2-vgaIMWIVKEoJ2HykAao)
 
 **Figure 5.** _This graph is an example of how to determine the dividend growth rate for an actual company. Dividend payments are plotted on the y-axis and year on the x-axis. The actual data are shown with a blue line. The dividend growth rate can be determined by fitting the data using a power-law function in Excel, shown as the dotted red line._
 
@@ -3322,8 +3312,6 @@ What do you think the return on your investment might be? Right! It’s 8%! Thus
 
 If we wanted to explore this in more detail, we could use our trusty cash flow diagram once again. Consider a bond’s cash flows, shown in the figure below:
 
-![Diagram of inventory carrying cost, showing inventory units held over time](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_7124ec356df644299f829ed2fd885f91_image.png?expiry=1795883871537&hmac=Las6gtQIFKFernVgzbDsrW3js-BzO5bFryqhNQBjx7U)
-
 _**Figure 1**_ _A cash flow diagram showing the initial investment for the bond, VB, the annual interest payments (determined by multiplying the Coupon Rate, C by the Face Value of the Bond, F), and the Face Value of the bond at redemption, F._
 
 The initial investment, the $1000 in this case, is the value of the bond, VB (recall the arrow is downward because it is a cash outflow to you, the investor). N is the number of years until maturity. F is the called the Face Value of the bond. And the interest earned each year, INT, is just the Coupon Rate, C, multiplied by the Face Value, F.
@@ -3336,8 +3324,6 @@ From the cash flow diagram the value of the bond, VB, can be determined in two p
     
 
 We can break the cash flow diagram into these two parts:
-
-![Diagram showing inventory carrying cost separated into two components](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_0d959cfc04964c589fa5d8a195e37c2f_image.png?expiry=1795883871537&hmac=6dtlPdyvg55ndhnpqkD8fe-BtHNzH7xEsiXFKaDcv5A)
 
 _**Figure 2**_ _The cash flow diagram from Figure 1 can be broken into two parts, one showing the impact of the Face Value at redemption (the middle cash flow diagram) and one showing the impact of the interest payments (the cash flow diagram on the right)._
 
@@ -3427,8 +3413,6 @@ Once again, we’ll break it up into two parts based on the cash flow diagrams. 
 
 For the 1st part:
 
-![Future Cash Flow Timeline Diagram](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_accb2d14c77e478aa28370bd7f3630b9_image.png?expiry=1795883881850&hmac=hRv0xUqh-wqpRI5W4ovkh3kZcywwHcjh9bqglOUXDAg)
-
 _**Figure 1**_ _The cash flow diagram showing the initial value of the bond, V__B(F)__, from the Face Value, F, at redemption after 6 years._
 
 We have:
@@ -3438,8 +3422,6 @@ V_{B(F)} = \frac{\$1000}{(1 + 0.08)^{6}} = \$630
 $$
 
 And for the 2nd part, we have:
-
-![Recurring Cash Flow Timeline Diagram](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_ed3fbff8e7b744c2b5e29e280cf26536_image.png?expiry=1795883881850&hmac=69sCKeazbgs_SQTn0j6pss6vb3_eeIa9ccHInbRg3Hk)
 
 _**Figure 2**_ _The cash flow diagram showing the initial value of the bond due to interest payments, V__B(INT)__, and the Face Value, F, at redemption after 6 years._
 
@@ -3554,19 +3536,13 @@ Yet, as you might recall from earlier in this course, the rate of return is alwa
 
 If you own one share of stock, you carry a lot of risk. This is demonstrated by the significant variability in stock price from one year to the next, resulting in a high statistical standard deviation. Owning multiple (uncorrelated) stocks reduces this risk, and owning all the stocks in the market reduces risk even further. This is represented by the lefthand and middle distributions shown in the figure below.
 
-![Graphic of diversification reducing investment risk, comparing different stock ownership types.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_7bb9ded8c8f84a6c9f353578411d1fab_image.png?expiry=1795883892368&hmac=U2Bdi5j9BnqOkhkjbIFrk89LTF2PfQS5QNBdrt2xLPg)
-
 **Figure 1.** _Three ways to consider statistical variability in stock prices. The normal distribution on the left shows the greatest variability occurs when one owns 1 stock. The middle distribution is narrower when one owns many stocks. The distribution on the right has zero variability, what we might expect if one owned stocks in the entire stock market._
 
 One might think that owning every company’s stock in the entire market, perhaps via a mutual fund or ETF, would reduce your risk to zero, as shown in the distribution on the right of the figure. But we know reality is different, as the stock market still fluctuates every day based on many factors, one being pure emotion! And that leads to what is known as “market risk”, as shown in the following illustration:
 
-![Graphic of two distributions showing variability in stock prices.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_6e25eee9fcb34f55a7992f92d9983bb5_image.png?expiry=1795883892368&hmac=jCiuNtIq7zkz64E14bTo7baNtRhFqGESZ1dk1NBAkUE)
-
 **Figure 2.** _Two distributions showing variability in stock prices. The distribution on the left is from Figure 1, showing zero risk as a straight line when owns the entire stock market. Yet reality indicates there is a small amount of risk, termed market risk, illustrated by the measurable width of the normal distribution._
 
 Market risk is the risk associated with the entire stock market. It’s the lowest risk you can achieve through diversifying one’s portfolio. Graphically we can see how this might work with the following illustration plotting Portfolio Risk (in terms of standard deviation of stock price) versus the Number of Stocks in one’s portfolio:
-
-![A graph showing portfolio risk (measured as the standard deviation) as a function of the number of stocks in a portfolio.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_691d4e4215484186b8e78ecbd046a46c_image.png?expiry=1795883892368&hmac=D0aeHHnn3kHd2VDEfx2B81oLLwYbd4Nd_wlRVDlvJ4g)
 
 **Figure 3.** _A graph showing portfolio risk (measured as the standard deviation) as a function of the number of stocks in a portfolio. The total portfolio risk is the blue line, which indicates risk is high initially due to the low number of stocks. Risk decreases through diversification until it asymptotically approaches the market risk. Investors cannot reduce their risk below this value regardless of how many different stocks they own._
 
@@ -3587,8 +3563,6 @@ Consider this scenario. Over a 4-year period, the ACME Company’s rate of retur
 
 If we plot RS versus RM, we have the following:
 
-![A plot of Stock Returns for a specific company, RS, versus overall Market Returns, RM.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_ee0d68d79bd740b1b5477d7abb98d25d_image.png?expiry=1795883892368&hmac=845kC2j85HwadGeF0jk-M2pNEJMPPxkVfJHY2ZKolMw)
-
 **Figure 4.** _A plot of Stock Returns for a specific company, R__S__, versus overall Market Returns, R__M__. A green line is drawn through the data points. The line has a slope beta, known as the beta coefficient, representing the variability in the company returns relative to variability in the market’s returns._
 
 The relationship between RS and RM is often linear, with the term $\beta$ (called the “beta coefficient”) as the slope of the line. The beta coefficient is an important parameter in the investing world, as it represents the rate of return of a company’s stock relative to that of the entire market. Consider these three different scenarios.
@@ -3601,8 +3575,6 @@ $$
 
 Company A has rates of return that match the market exactly, leading to a beta coefficient of 1. For example, a 1% change in the market correlates with a 1% change in Company A’s returns. Importantly, we would say that Company A has an “average risk”, because it matches the market risk.
 
-![A plot of Stock Returns for a Company A where the slope, or beta coefficient, is 1.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_901afa36a85344bfbcb753acbe69cef2_image.png?expiry=1795883892368&hmac=mucHtXc5mJI4iUvOvREztdMI-DYdNKm1XlQTCvmMceU)
-
 **Figure 5.** _A plot of Stock Returns for a Company A versus overall Market Returns, R__M__, where the slope of the line, the beta coefficient, is 1, indicating the variability in Company A’s returns mirror those of the market overall._
 
 ### Scenario 2
@@ -3612,8 +3584,6 @@ $$
 $$
 
 Company B has a beta coefficient of 2. Which tells us that Company B’s returns vary more relative to the market’s returns; a 1% variation in the market correlates with a 2% variation in Company B’s returns. We now say that Company B has "higher risk", because it is more volatile than the market.
-
-![A plot of Stock Returns for Companies A and B, with those from Company C, all plotted versus overall Market Returns, RM.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_e9284f91eef34775bf3816fb2ed1b42c_image.png?expiry=1795883892368&hmac=YVgKMBJN-CYv4Q1JmOqckxbFz8Yfim6XscC52uo5ggE)
 
 **Figure 7.** _A plot of Stock Returns for Companies A and B, with those from Company C, all plotted versus overall Market Returns, R__M__. In this case the slope of the line for Company C is less than 1, indicating Company C’s returns vary less than those of the market overall._
 
@@ -3633,21 +3603,15 @@ You might be asking “where do we find a company’s beta coefficient, $\beta$?
 
 Nvidia has a $\beta$ of 2.24 according to the finance site finance.yahoo.com (see figure below, taken on May 4, 2026). The red box was added to show where the beta coefficient is often found on such sites. (Note: The term “5Y Monthly” means the beta coefficient was determined using monthly stock price data over a 5-year period.) This means Nvidia’s stock price is much more volatile than the overall market, and its returns are therefore more volatile. It also means Nvidia’s rate of return based on its stock price is more than twice as high as the market returns – probably why Nvidia has been such a tremendous investment these past several years!
 
-![A screenshot from Yahoo!Finance showing the beta coefficient for Nvidia is 2.24](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_92095d17b7cb4605968315be36a9c006_image.png?expiry=1795883892369&hmac=DyyAq0fiA1_lJjcNOTtC6hdix8LBHNLGI0JVVgIdFe4)
-
 **Figure 8**_. A screenshot from Yahoo!Finance showing the beta coefficient for Nvidia is 2.24, highlighted by the red box. Screenshot of Nvidia Corporation (NVDA) from_ [_finance.yahoo.com_](https://finance.yahoo.com/quote/NVDA/) _taken by Dr. Michael Readey on May 4, 2026._
 
 Now consider the beta coefficient of the Ball Corporation, maker of aluminum packaging products. Ball has a $\beta$ near 1, meaning Ball’s risk is nearly the same as the market’s risk. And their returns would match the market’s quite closely.
-
-![A screenshot from Yahoo!Finance showing the beta coefficient for the Ball Corporation is 1.07](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_10dde5b76fbd436d87325d5b08d35098_image.png?expiry=1795883892368&hmac=yOVpGoBli8rZYVpzVSEfQSE37lXjc6ANUB38p0ZeG4c)
 
 **Figure 9.** _A screenshot from Yahoo!Finance showing_ _the beta coefficient for the Ball Corporation is 1.07, highlighted by the red box. Screenshot of Ball Corporation (BALL) from_ [_finance.yahoo.com_](https://finance.yahoo.com/quote/BALL/) _taken by Dr. Michael Readey on May 4, 2026._
 
 Finally, consider the Proctor & Gamble (P&G) Company, a provider of consumer products such as paper towels and laundry detergent. P&G has a beta coefficient of just 0.40, meaning it is a much lower risk than the market overall. As such, investors should anticipate much lower returns.
 
 Does this make for a good investment opportunity? Perhaps! Especially if investors are seeking low risk stocks to add to their portfolio.
-
-![A screenshot from Yahoo!Finance showing the beta coefficient for the Proctor and Gamble Corporation (P&G) is 0.40](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_dd9a5a89a8194eb887a1d2e941cb4451_image.png?expiry=1795883892369&hmac=gA0I4hg-n1VZA_ZV9Wf0s1nmUNWu6qhg4HEX1lcvMVI)
 
 **Figure 10.** _A screenshot from Yahoo!Finance showing the beta coefficient for the Proctor and Gamble Corporation (P&G) is 0.40, highlighted by the red box. Screenshot of The Proctor & Gamble Company (PG) from_ [_finance.yahoo.com_](https://finance.yahoo.com/quote/PG/) _taken by Dr. Michael Readey on May 4, 2026._
 
@@ -3703,8 +3667,6 @@ $$
 
 Economists and financial analysts have developed a tool to relate all these parameters, in what is known as the Security Market Line, or “SML”, as illustrated in the figure below.
 
-![An illustration showing the Security Market Line, or SML](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_8bffa912619e4724a04ebebe6384f973_image.png?expiry=1795883909642&hmac=fjROSxbnCUfLSMaa4as9IPP3jZaUi_tyWDJZ7bnky8g)
-
 **Figure 1.** _An illustration showing the Security Market Line, or SML. The SML is determined by plotting Rates of Return for a Stock (the y-axis) versus the beta coefficient (the x-axis)._
 
 The SML is determined by first plotting the market’s rate of return and the risk-free rate of return versus the beta coefficient. The Security Market Line’ origin is at $\beta$ = 0 and the Risk-Free Rate of Return, RRF. It then slopes upward, passing through the market’s rate of return at a $\beta$= 1. The risk-free rate of return, RRF, is independent of $\beta$, represented by the blue box in the figure. From there one can calculate a company’s required rate of return based on its risk relative to the market overall.
@@ -3723,8 +3685,6 @@ Consider the ACME company once again, and we want to determine its required ra
     
 
 Using the graph below, a line was drawn from $\beta$=1 and RRF = 3% upward through b=1 and RM=9%. This defines the Security Market Line, SML. ACME has a $\beta$ = 1.5, so we drew a line upwards (the red dashed line) until it intersected the SML. We then drew another line to where it intersects the y-axis, which then indicates RS, ACME’s required rate of return based on its $\beta$ of 1.5. If we had this graph properly scaled, we would know that RS for ACME would be 12%.
-
-![An illustration showing how to determine the required rate of return for the ACME company using the SML from Figure 1](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_54f8497dc88c43b3b0e40186fa52330c_image.png?expiry=1795883909642&hmac=Ay1C1pee6Ofqv1q0pHulYiH8r8zypk8PUVSfr5uf8-E)
 
 **Figure 2.** _An illustration showing how to determine the required rate of return for the ACME company using the SML from Figure 1 based on a Risk-Free Return of 3%, a market premium of 6%, and ACME’s beta coefficient of 1.5, its required rate of return is graphically determined to be 12%._
 
