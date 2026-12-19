@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Product Cost and Cash Flow Analysis.md",
+                "file": "source/content/Product Cost and Cash Flow Analysis.md",
                 "mode": "source",
                 "source": false
               },
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Product Cost and Cash Flow Analysis.md",
+                "file": "source/content/Product Cost and Cash Flow Analysis.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Product Cost and Cash Flow Analysis.md",
+                "file": "source/content/Product Cost and Cash Flow Analysis.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Product Cost and Cash Flow Analysis.md",
+                "file": "source/content/Product Cost and Cash Flow Analysis.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,6 +191,8 @@
   },
   "active": "e7edc04a266cfa6c",
   "lastOpenFiles": [
+    "README.md",
+    "Product Cost and Cash Flow Analysis.md",
     "source/content/Attachments/CleanShot 2026-12-10 at 14.49.37.png",
     "source/content/Attachments/CleanShot 2026-12-10 at 08.51.19@2x.png",
     "source/content/Attachments/CleanShot 2026-12-10 at 11.56.50.png",
@@ -201,7 +203,6 @@
     "source/content/Attachments/CleanShot 2026-12-13 at 10.31.12.png",
     "source/content/Attachments/CleanShot 2026-12-18 at 16.36.20@2x.png",
     "source/content/Attachments/Pasted image 20260905170640.png",
-    "source/content/Attachments/CleanShot 2026-11-19 at 14.27.45@2x.png",
     "source/content/Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L4_The-Balance-Sheet.pdf",
     "source/content/Attachments/undergradmath.pdf",
     "source/content/Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L3_The-Income-Statement-The-Basics.pdf",
@@ -213,8 +214,6 @@
     "source/content/Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L5_Statement-of-Cash-Flows-the-Basics.pdf",
     "source/content/Attachments",
     "source/content/Product Cost and Cash Flow Analysis.md",
-    "CleanShot 2026-11-28 at 16.51.43.png.md",
-    "Product Cost and Cash Flow Analysis.md",
-    "README.md"
+    "CleanShot 2026-11-28 at 16.51.43.png.md"
   ]
 }
