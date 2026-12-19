@@ -1,0 +1,9 @@
+{
+  "remoteURL": "https://github.com/coconootcode/Obsidian",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": true,
+  "checkStatusOnLoad": true,
+  "noticeLevel": "ALL",
+  "showSyncSuccessNotice": true
+}
