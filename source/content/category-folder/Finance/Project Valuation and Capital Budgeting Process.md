@@ -960,7 +960,7 @@ Shift in supply or demand will cause equilibrium to be disrupted
 ### Formula
 
 $$
-\begin{flalign}
+\begin{align*}
 & FC = PC (1+f)^N && \\
 \\
 & \text{Where:} \\
@@ -969,7 +969,7 @@ $$
 & \quad \text{PC = Present cost of a good or service} \\
 & \quad \text{f = Inflation Rate} \\
 & \quad \text{N = Number of years}
-\end{flalign}
+\end{align*}
 $$
 
 ![[CleanShot 2026-12-12 at 12.24.19.png]]

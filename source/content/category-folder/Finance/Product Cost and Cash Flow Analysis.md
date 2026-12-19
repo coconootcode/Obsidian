@@ -2927,7 +2927,7 @@ To evaluate long-term wealth accumulation, financial analysts build three progre
 +----------------------------------------------------------------------------------------------------+
 ```
 
-### Model 1: One-Time Lump-Sum Investment ($10,000 at $t=0$)
+### Model 1: One-Time Lump-Sum Investment (\$10,000 at $t=0$)
 * **Spreadsheet Architecture:**
   * Inputs: Initial Investment (Cell `B3` = `-$10,000`), Rate of Return (Cell `B4` = `8%`)
   * Columns: Year (`A`), Beginning Balance (`B`), Annual Return (`C` = `B * $B$4`), Ending Total (`D` = `B + C`)
