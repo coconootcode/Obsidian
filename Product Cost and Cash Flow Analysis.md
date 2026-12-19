@@ -76,7 +76,7 @@ To illustrate how financial management governs technical decision-making, consid
 2. **Target Costing and Design Trade-offs (Electric Vehicle Battery Design)**  
    An engineering team designing battery packs for a new electric vehicle must evaluate two alternatives: a 500-mile range pack versus a 300-mile range pack. Determining the precise cost structure of each option is essential to align product design with market pricing and profitability targets.
 
-3. **Capital Budgeting Competition ($1M Allocation Challenge)**  
+3. **Capital Budgeting Competition (\$1M Allocation Challenge)**  
    During an annual budgeting cycle, an executive committee has a total capital budget of \$1,000,000 to allocate across competing corporate initiatives:
    * **Engineering Proposal:** \$800,000 for new product development.
    * **Manufacturing Proposal:** \$800,000 for advanced production machinery to improve operational efficiency.
