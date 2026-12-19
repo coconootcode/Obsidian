@@ -3153,7 +3153,7 @@ Let’s begin with a simple case. What is the price you should pay today for a s
 
 Ok, lets break this down as there are a few parameters here we have not encountered before.
 
-The analysts future estimated stock price a year from now (P1) is estimated to be $40. Where did that value come from? From financial sites like finance.yahoo.com once again, where you can see how analysts view ACME and what they anticipate its financial performance to be in the future. From those same sites, we know ACME pays $1.50 per share in dividends (what we call D1) and, we will only hold onto the stock for one year (N=1).
+The analysts future estimated stock price a year from now (P1) is estimated to be \$40. Where did that value come from? From financial sites like finance.yahoo.com once again, where you can see how analysts view ACME and what they anticipate its financial performance to be in the future. From those same sites, we know ACME pays $1.50 per share in dividends (what we call D1) and, we will only hold onto the stock for one year (N=1).
 
 The other critical part is the expected rate of return, r. When we estimate the price we are willing to pay for a share of stock, we implicitly have some rate of return in mind. So, we use that rate of return in our calculations and see if it makes sense or not.
 
