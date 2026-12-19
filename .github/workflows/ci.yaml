@@ -1,48 +1,54 @@
-name: Build and Test
+name: Build and Deploy (Quartz v5)
 
 on:
   push:
     branches: ["main"]
   workflow_dispatch:
 
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  build-and-test:
+  build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 0 # full history, for created/modified dates
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      # Builds the notes in source/content with the latest Quartz 5 release.
+      # The v4 copy of Quartz under source/ is not used by this build.
+      - name: Build Quartz v5
+        id: quartz
+        uses: quartz-community/action@3bece8acc3f94316e0f0962d70d22f98125c52bc # v1.0.2
         with:
-          node-version: 20
+          directory: source/content
+          output: public
+          upload-pages-artifact: false
 
-      - name: Cache dependencies
-        uses: actions/cache@v4
+      - name: Copy raw HTML folder
+        env:
+          OUT: ${{ steps.quartz.outputs.output }}
+          QUARTZ_VERSION: ${{ steps.quartz.outputs.quartz-version }}
+        run: |
+          cp -r source/raw_html/* "$OUT/" || true
+          echo "Built with Quartz $QUARTZ_VERSION"
+          ls -la "$OUT"
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v5
         with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
-
-      - run: npm install
-        working-directory: ./source
-
-      - name: chmod
-        run: chmod +x ./quartz/bootstrap-cli.mjs
-        working-directory: ./source
-
-      - name: Ensure Quartz builds
-        run: npx quartz build --bundleInfo
-        working-directory: ./source
+          path: ${{ steps.quartz.outputs.output }}
+          retention-days: 1
 
   deploy:
-    needs: build-and-test
+    needs: build
     permissions:
-      contents: read
       pages: write
       id-token: write
     environment:
@@ -50,38 +56,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Build Quartz
-        run: |
-          npm install
-          npx quartz build
-        working-directory: ./source
-
-      - name: Copy raw HTML folder
-        run: |
-          ls -la
-          cp -r raw_html/* public/ || true
-          echo "Contents of public directory:"
-          ls -la public/
-        working-directory: ./source
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v4
-
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./source/public
-          retention-days: 1
-
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

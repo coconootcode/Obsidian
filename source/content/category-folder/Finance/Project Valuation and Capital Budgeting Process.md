@@ -162,10 +162,10 @@ Where:
 
 For example, if you invest $1000 into an account with an APR of 10%, compounded quarterly, what would the future value be in 2 years? 
 
-$$ FV = $1000(1+\frac{0.10}{4})^{4*2} $$
-$$\\ FV = $1000(1+0.025)^{8} $$
-$$\\ FV = $1000(1.2184) $$
-$$\\ FV = $1218.40 $$
+$$ FV = \$1000(1+\frac{0.10}{4})^{4*2} $$
+$$\\ FV = \$1000(1+0.025)^{8} $$
+$$\\ FV = \$1000(1.2184) $$
+$$\\ FV = \$1218.40 $$
 
 Simply, just ensure you know: 
 1. Interest rate per compounding period ($\frac{1}{M}$)
@@ -253,13 +253,13 @@ $$
 Now we take the present value of the outflows, which is just the initial investment since we already accounted for the operational expense outflows in our PV inflow expressions.
 
 $$\\
-PV_\text{investment} = $52,000
+PV_\text{investment} = \$52,000
 $$
 
 Therefore, we can see the `NPV` will be: 
 
 $$\\
-\textbf{NPV} = $82,915 - $52,000 = $30,915 \\
+\textbf{NPV} = \$82,915 - \$52,000 = \$30,915 \\
 $$
 
 Since the `NPV` is greater than 0, this project is economically viable.
@@ -282,24 +282,24 @@ Putting it all together:
 
 $$\\
 PV_\text{inflows} = \$23,000 \left[\frac{(1+0.12)^5-1}{0.12(1+0.12)^5} \right ]
-+ $10,400\left[\frac{1}{(1+0.12)^5} \right ]
++ \$10,400\left[\frac{1}{(1+0.12)^5} \right ]
 $$
 
 $$\\
-PV_\text{inflows} = $82,915 + $5,901
+PV_\text{inflows} = \$82,915 + \$5,901
 \\
 \\
-= $88,816
+= \$88,816
 $$
 
 > That $10,400 inflow at year 5 for the scrap value actually only ends up adding $5,901 when it is discounted.
 
 $$\\
-PV_\text{investment} = $52,000
+PV_\text{investment} = \$52,000
 $$
 
 $$\\
-\therefore \text{ our new } \textbf{NPV} = $36,816
+\therefore \text{ our new } \textbf{NPV} = \$36,816
 \\
 $$ 
 
@@ -589,7 +589,7 @@ Therefore, the cost of capital for this project is the weighted average interest
 
 $$
 \\
-\\ \text{Cost of Capital} = \left ( \frac{$4M}{$10M} \right ) 8\% + \left ( \frac{$6M}{$10M} \right ) 6\%  = 6.8\%\\
+\\ \text{Cost of Capital} = \left ( \frac{\$4M}{\$10M} \right ) 8\% + \left ( \frac{\$6M}{\$10M} \right ) 6\%  = 6.8\%\\
 $$
 
 ##### Consider company with no debt, investing in project with profits from previous yr:
