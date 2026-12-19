@@ -3132,6 +3132,25 @@ If only it were so easy to determine the company’s intrinsic value...Yet let's
 
 According to financial theory, the price you would pay today for any investment is just the present value of all future cash flows, discounted by a specified rate of return. In the case of stocks, there are two cash flows to consider:
 
+```text
+ Cash in   ^         D1         D2         D3                DN + PN
+ (to you)  |         ^          ^          ^                   ^
+           |         |          |          |                   |
+           |         |          |          |                   |
+           +---------+----------+----------+------- ... -------+----> Year
+           0         1          2          3                   N
+           |
+ Cash out  |
+ (from you)v
+           P0 = price paid today
+
+ The two cash flows from owning a stock:
+   1) dividends received each year (D1, D2, ... DN)
+   2) the price when you sell (PN)
+```
+
+**Figure 1.** _The two cash flows from a stock: the dividends received each year and the price when you sell._
+
 In this sense, the stock price looks much like how we calculated the value of a bond.
 
 ## A Practical Example
@@ -3154,6 +3173,21 @@ The analysts future estimated stock price a year from now (P1) is estimated to b
 The other critical part is the expected rate of return, r. When we estimate the price we are willing to pay for a share of stock, we implicitly have some rate of return in mind. So, we use that rate of return in our calculations and see if it makes sense or not.
 
 Let’s continue with our example to show what is happening. Here is the cash flow diagram we are interested in, with P0 being the price of the stock we are willing to pay.
+
+```text
+                                     P1 + D1 = $40 + $1.50 = $41.50
+                                       ^
+                                       |
+                                       |
+                                       |
+           +---------------------------+----> Year
+           0                           1
+           |
+           v
+           P0 = ?   (price we are willing to pay today, r = 15%)
+```
+
+**Figure 2.** _Cash flow diagram for holding ACME for one year: pay P0 today, then receive the sale price P1 and the dividend D1 at the end of year 1._
 
 This looks much like our bond model, just for 1 year. But the equation is the same as our basic present value equation:
 
@@ -3198,6 +3232,20 @@ Yet let’s say you are a savvy investor that follows the Warren Buffett approac
 
 The basic idea is we never sell the stock, therefore we only have to consider the present value of the dividends, which we assume also go on in perpetuity. The cash flow diagram for that scenario looks like the following:
 
+```text
+                 D       D       D       D       D       D
+                 ^       ^       ^       ^       ^       ^
+                 |       |       |       |       |       |
+                 |       |       |       |       |       |      ... forever
+           +-----+-------+-------+-------+-------+-------+---- - - - -> Year
+           0     1       2       3       4       5       6
+           |
+           v
+           P0 = ?   (price today; the stock is never sold)
+```
+
+**Figure 3.** _The value of a stock held forever: equal dividends D every year, in perpetuity, and no sale price._
+
 If all the future dividends are the same, this becomes similar to our bond valuation model – without the redemption part at the very end. It also looks like the equation we used when considering cash flows in perpetuity (from our TVM discussions).
 
 Recall our perpetuity equation relates the investment P to annual payments, A (“Annuities”) and the interest rate, i:
@@ -3230,6 +3278,23 @@ Yet that is not usually the case, at least for most companies. So, let’s see h
 
 Most dividends increase every year - as companies that are still around tend to grow. The cash flows look like the following:
 
+```text
+                                                     D1(1+g)^3
+                                        D1(1+g)^2       ^
+                           D1(1+g)         ^            |
+               D1             ^            |            |
+               ^              |            |            |
+               |              |            |            |    ... grows at
+               |              |            |            |        rate g forever
+           +---+--------------+------------+------------+---- - - - -> Year
+           0   1              2            3            4
+           |
+           v
+           P0 = ?        (D0 = dividend paid today;  D1 = D0 (1+g))
+```
+
+**Figure 4.** _A stock held forever whose dividend grows at rate g each year: D1 at the end of year 1, then D1(1+g), D1(1+g)^2, and so on._
+
 In this model, D0 is the dividend paid today, and D1 the expected dividend paid at the end of Year 1. Beyond that time, the dividend increases by an amount (1+g), where g is the growth rate (e.g., 5%, or 0.05 for our calculations).
 
 Fortunately, this potentially complex mathematical endeavor simplifies to the following, where P0 is the estimated stock price today, and r is the desired rate of return:
@@ -3259,6 +3324,28 @@ We did make one simple assumption here. That the dividend growth rate was 10% pe
 ### Example of the Gordon Growth Model from Dr. Readey
 
 The following is an analysis I did several years ago. I went to a company’s financial data and used Excel to plot its dividends from 1996 through 2019. Those are the blue data in the chart below. I then used Excel’s parametric power law fitting function (the red dashed line) which showed the dividend growth rate was about 10.5% per year. From there we can estimate the company’s intrinsic stock price using its dividend one year in the future and our desired rate of return!
+
+```text
+  Dividend ($/share)
+     ^
+     |                                                     o
+     |                                                   .'
+     |                                                 o'
+     |                                              .o'
+     |                                          o .'
+     |                                     o  .'
+     |                               o  ..'
+     |                       o o ..''
+     |           o o  o ...''
+     |  o o o o ...'''
+     +---------------------------------------------------------> Year
+      1996                                                  2019
+
+      o      actual dividends paid
+      . . .  power-law fit in Excel: growth rate g ~ 10.5% per year
+```
+
+**Figure 5.** _Estimating the dividend growth rate: plot a company's dividends by year (1996 to 2019) and fit a power-law trend line; here g is about 10.5% per year._
 
 ## Final Thoughts on the Dividend Models for Stock Valuation
 
@@ -3302,6 +3389,26 @@ What do you think the return on your investment might be? Right! It’s 8%! Thus
 
 If we wanted to explore this in more detail, we could use our trusty cash flow diagram once again. Consider a bond’s cash flows, shown in the figure below:
 
+```text
+                                                             F
+                                                             ^
+            INT       INT       INT                 INT      |
+             ^         ^         ^                   ^       |
+             |         |         |                   |       |
+             |         |         |                   |       |
+           +-+---------+---------+------- ... -------+-------+
+           0 1         2         3                  N-1      N     Year
+           |
+           v
+           VB  (price paid for the bond)
+
+   INT = C x F  (Coupon Rate x Face Value), paid every year
+   F   = Face Value, paid back at redemption (year N)
+   e.g. VB = $1,000,  C = 8%,  INT = $80/yr,  N = 10,  F = $1,000
+```
+
+**Figure 1.** _A bond's cash flows: you pay VB today, receive interest INT = C x F every year, and get the Face Value F back at year N._
+
 The initial investment, the $1000 in this case, is the value of the bond, VB (recall the arrow is downward because it is a cash outflow to you, the investor). N is the number of years until maturity. F is the called the Face Value of the bond. And the interest earned each year, INT, is just the Coupon Rate, C, multiplied by the Face Value, F.
 
 From the cash flow diagram the value of the bond, VB, can be determined in two parts:
@@ -3312,6 +3419,24 @@ From the cash flow diagram the value of the bond, VB, can be determined in two p
     
 
 We can break the cash flow diagram into these two parts:
+
+```text
+        The bond (VB)          =      Face value part      +      Interest part
+                                         VB(F)                      VB(INT)
+
+                     F                            F
+                     ^                            ^
+     ^   ^   ^   ^   |                            |         ^   ^   ^   ^   ^
+     |   |   |   |   |                            |         |   |   |   |   |
+   +-+---+---+---+---+          +-----------------+       +-+---+---+---+---+
+   0 1   2  ...  N              0                 N       0 1   2  ...  N
+   |                            |                         |
+   v VB                         v VB(F)                   v VB(INT)
+
+                          VB  =  VB(F)  +  VB(INT)
+```
+
+**Figure 2.** _Splitting the bond into two parts: the Face Value paid at redemption, VB(F) (middle), and the yearly interest payments, VB(INT) (right)._
 
 Then the value of the bond, VB, is just: VB = VB(F) + VB(INT)
 
@@ -3399,6 +3524,21 @@ Once again, we’ll break it up into two parts based on the cash flow diagrams. 
 
 For the 1st part:
 
+```text
+                                                         F = $1,000
+                                                             ^
+                                                             |
+                                                             |
+                                                             |
+           +--------+--------+--------+--------+--------+----+
+           0        1        2        3        4        5    6     Year
+           |
+           v
+           VB(F) = ?      (i = 8%)
+```
+
+**Figure 1.** _Part 1: the value today, VB(F), of the $1,000 Face Value repaid at redemption 6 years from now._
+
 We have:
 
 $$
@@ -3406,6 +3546,20 @@ V_{B(F)} = \frac{\$1000}{(1 + 0.08)^{6}} = \$630
 $$
 
 And for the 2nd part, we have:
+
+```text
+                 $80      $80      $80      $80      $80      $80
+                  ^        ^        ^        ^        ^        ^
+                  |        |        |        |        |        |
+                  |        |        |        |        |        |
+           +------+--------+--------+--------+--------+--------+----> Year
+           0      1        2        3        4        5        6
+           |
+           v
+           VB(INT) = ?    (i = 8%)
+```
+
+**Figure 2.** _Part 2: the value today, VB(INT), of the six remaining $80 interest payments._
 
 And…
 
@@ -3518,9 +3672,64 @@ Yet, as you might recall from earlier in this course, the rate of return is alwa
 
 If you own one share of stock, you carry a lot of risk. This is demonstrated by the significant variability in stock price from one year to the next, resulting in a high statistical standard deviation. Owning multiple (uncorrelated) stocks reduces this risk, and owning all the stocks in the market reduces risk even further. This is represented by the lefthand and middle distributions shown in the figure below.
 
+```text
+       Own 1 stock              Own many stocks          Own the entire market
+                                                              (in theory)
+                                       _                           |
+                                      / \                          |
+                                     /   \                         |
+           _.---._                  /     \                        |
+        _.'       '._             _/       \_                      |
+   ___.'             '.___   ____/           \____                 |
+   -----------------------   ---------------------    -------------+-------------
+          return                    return                      return
+
+   wide spread = high risk   narrower = lower risk      no spread = zero risk
+```
+
+**Figure 1.** _Variability in stock returns: wide with one stock (left), narrower with many stocks (middle), and in theory none when owning the entire market (right)._
+
 One might think that owning every company’s stock in the entire market, perhaps via a mutual fund or ETF, would reduce your risk to zero, as shown in the distribution on the right of the figure. But we know reality is different, as the stock market still fluctuates every day based on many factors, one being pure emotion! And that leads to what is known as “market risk”, as shown in the following illustration:
 
+```text
+     Theory: own the entire market         Reality: own the entire market
+                    |                                     _
+                    |                                    / \
+                    |                                   /   \
+                    |                                  /     \
+                    |                                _/       \_
+                    |                           ____/           \____
+     ---------------+---------------        -----------------------------
+                 return                                return
+                                                    |<--------->|
+       zero width = zero risk                 small width = market risk
+```
+
+**Figure 2.** _In theory owning the whole market removes all risk (left); in reality a small spread remains (right), called market risk._
+
 Market risk is the risk associated with the entire stock market. It’s the lowest risk you can achieve through diversifying one’s portfolio. Graphically we can see how this might work with the following illustration plotting Portfolio Risk (in terms of standard deviation of stock price) versus the Number of Stocks in one’s portfolio:
+
+```text
+  Portfolio risk
+  (std. deviation)
+     ^
+     |*
+     | *
+     |  *
+     |   *                        Diversifiable risk
+     |    *.                      (removed by adding more stocks)
+     |      *.
+     |        '*.
+     |           '**..
+     |                ''**...
+     |                       '''****.....
+     |- - - - - - - - - - - - - - - - - -''''*************************
+     |                                                  ^
+     |                                   Market risk: cannot be diversified away
+     +-----------------------------------------------------------------> Number of stocks
+```
+
+**Figure 3.** _Total portfolio risk (*) falls as stocks are added and levels off at the market risk (dashed), which diversification cannot remove._
 
 The overall risk, the blue line, decreases with increasing number of stocks, approaching the market risk when one owns the entire market. Practically, investors can reduce their risk through diversification, called Diversifiable Risk, by increasing the number of stocks in their portfolio. But this only works up to a point, where risk becomes defined by the market risk – something investors cannot control.
 
@@ -3539,6 +3748,36 @@ Consider this scenario. Over a 4-year period, the ACME Company’s rate of retur
 
 If we plot RS versus RM, we have the following:
 
+```text
+    RS, ACME return (%)
+    ^
+15 |                                               ..
+   |                                             ..
+14 |                                          ..o (13.3, 14)
+   |                                        ..
+13 |                                     ..o (12.5, 13)
+   |                                   ..
+12 |                                ...
+   |                             ...
+11 |                        o (10, 11)
+   |                        ...
+10 |                      ..
+   |                   ...
+ 9 |                 ..
+   |              ...
+ 8 |           ...
+   |         ..
+ 7 |      ...o (7.5, 7)
+   |    ..
+ 6 |  ..
+   +------+-----+-----+-----+-----+-----+-----+-----+---> RM, Market return (%)
+    6     7     8     9    10    11    12    13    14
+
+   o  yearly returns (Year 1-4)     . . .  best-fit line, slope = beta (~1.16)
+```
+
+**Figure 4.** _ACME's yearly returns (RS) plotted against the market's (RM). The slope of the line through the points is the beta coefficient._
+
 The relationship between RS and RM is often linear, with the term $\beta$ (called the “beta coefficient”) as the slope of the line. The beta coefficient is an important parameter in the investing world, as it represents the rate of return of a company’s stock relative to that of the entire market. Consider these three different scenarios.
 
 ### Scenario 1
@@ -3549,6 +3788,32 @@ $$
 
 Company A has rates of return that match the market exactly, leading to a beta coefficient of 1. For example, a 1% change in the market correlates with a 1% change in Company A’s returns. Importantly, we would say that Company A has an “average risk”, because it matches the market risk.
 
+```text
+    RS, Stock return (%)
+    ^
+10 |                                       //Company A: beta = 1
+   |                                    ///
+   |                                 ///
+ 8 |                               //
+   |                            ///
+   |                         ///
+ 6 |                      ///
+   |                   ///
+ 4 |                ///
+   |             ///
+   |          ///
+ 2 |        //
+   |     ///
+   |  ///
+ 0 |//
+   +--------+-------+-------+-------+-------+---> RM, Market return (%)
+    0       2       4       6       8      10
+
+   A 1% change in the market moves Company A's return by 1%.
+```
+
+**Figure 5.** _Company A's returns move one-for-one with the market's: the slope, beta, is 1._
+
 ### Scenario 2
 
 $$
@@ -3556,6 +3821,36 @@ $$
 $$
 
 Company B has a beta coefficient of 2. Which tells us that Company B’s returns vary more relative to the market’s returns; a 1% variation in the market correlates with a 2% variation in Company B’s returns. We now say that Company B has "higher risk", because it is more volatile than the market.
+
+```text
+    RS, Stock return (%)
+    ^
+20 |                                                 ## Company B (#): beta = 2   (higher risk)
+   |                                               ##
+   |                                            ###
+   |                                          ##
+16 |                                       ###
+   |                                     ##
+   |                                  ###
+   |                                ##
+12 |                             ###
+   |                           ##
+   |                        ###                     *** Company A (*): beta = 1
+   |                      ##                   *****
+ 8 |                   ###                *****
+   |                 ##              *****
+   |              ###           *****
+   |            ##         *****                  ..... Company C (.): beta = 0.5 (lower risk)
+ 4 |         ###      *****            ...........
+   |       ##    *****        .........
+   |    ### *****  ...........
+   |  #***.........
+ 0 |......
+   +----------+---------+---------+---------+---------+---> RM, Market return (%)
+    0         2         4         6         8        10
+```
+
+**Figure 7.** _Companies A (beta = 1), B (beta = 2) and C (beta = 0.5): the steeper the line, the more a company's returns swing with the market._
 
 ### Scenario 3
 
@@ -3573,11 +3868,59 @@ You might be asking “where do we find a company’s beta coefficient, $\beta$?
 
 Nvidia has a $\beta$ of 2.24 according to the finance site finance.yahoo.com (see figure below, taken on May 4, 2026). The red box was added to show where the beta coefficient is often found on such sites. (Note: The term “5Y Monthly” means the beta coefficient was determined using monthly stock price data over a 5-year period.) This means Nvidia’s stock price is much more volatile than the overall market, and its returns are therefore more volatile. It also means Nvidia’s rate of return based on its stock price is more than twice as high as the market returns – probably why Nvidia has been such a tremendous investment these past several years!
 
+```text
+   +--------------------------------------------------+
+   | NVIDIA Corporation (NVDA)                        |
+   |  finance.yahoo.com  -  Summary (May 4, 2026)     |
+   |--------------------------------------------------|
+   |  Previous Close                 ...              |
+   |  Market Cap                     ...              |
+   | +----------------------------------------------+ |
+   | |  Beta (5Y Monthly)            2.24           | |   <-- beta
+   | +----------------------------------------------+ |
+   |  PE Ratio (TTM)                 ...              |
+   +--------------------------------------------------+
+```
+
+**Figure 8.** _Where to find beta on finance.yahoo.com: Nvidia's Beta (5Y Monthly) is 2.24 (as of May 4, 2026)._
+
 Now consider the beta coefficient of the Ball Corporation, maker of aluminum packaging products. Ball has a $\beta$ near 1, meaning Ball’s risk is nearly the same as the market’s risk. And their returns would match the market’s quite closely.
+
+```text
+   +--------------------------------------------------+
+   | Ball Corporation (BALL)                          |
+   |  finance.yahoo.com  -  Summary (May 4, 2026)     |
+   |--------------------------------------------------|
+   |  Previous Close                 ...              |
+   |  Market Cap                     ...              |
+   | +----------------------------------------------+ |
+   | |  Beta (5Y Monthly)            1.07           | |   <-- beta
+   | +----------------------------------------------+ |
+   |  PE Ratio (TTM)                 ...              |
+   +--------------------------------------------------+
+```
+
+**Figure 9.** _Ball Corporation's Beta (5Y Monthly) on finance.yahoo.com is 1.07 (as of May 4, 2026)._
 
 Finally, consider the Proctor & Gamble (P&G) Company, a provider of consumer products such as paper towels and laundry detergent. P&G has a beta coefficient of just 0.40, meaning it is a much lower risk than the market overall. As such, investors should anticipate much lower returns.
 
 Does this make for a good investment opportunity? Perhaps! Especially if investors are seeking low risk stocks to add to their portfolio.
+
+```text
+   +--------------------------------------------------+
+   | The Procter & Gamble Company (PG)                |
+   |  finance.yahoo.com  -  Summary (May 4, 2026)     |
+   |--------------------------------------------------|
+   |  Previous Close                 ...              |
+   |  Market Cap                     ...              |
+   | +----------------------------------------------+ |
+   | |  Beta (5Y Monthly)            0.40           | |   <-- beta
+   | +----------------------------------------------+ |
+   |  PE Ratio (TTM)                 ...              |
+   +--------------------------------------------------+
+```
+
+**Figure 10.** _Procter & Gamble's Beta (5Y Monthly) on finance.yahoo.com is 0.40 (as of May 4, 2026)._
 
 ## Summary
 
@@ -3631,6 +3974,32 @@ $$
 
 Economists and financial analysts have developed a tool to relate all these parameters, in what is known as the Security Market Line, or “SML”, as illustrated in the figure below.
 
+```text
+     Rate of return for a stock
+     ^
+    |
+    |                                               //Security Market Line (SML)
+    |                                          /////
+    |                                       ///
+    |                                  /////
+    |                               ///
+    |                          /////
+ RM |-----------------------///
+    |                  ///// :
+    |               ///      :
+    |          /////         :} RMP = RM - RRF
+    |       ///              :
+    |  /////                 :
+RRF |//                      :
+    |                        :
+    |                        :
+    |                        :
+    +------------------------+-----------------------+---> beta
+     0                      1.0                     2.0
+```
+
+**Figure 1.** _The Security Market Line: starts at the risk-free rate RRF when beta = 0 and passes through the market return RM at beta = 1._
+
 The SML is determined by first plotting the market’s rate of return and the risk-free rate of return versus the beta coefficient. The Security Market Line’ origin is at $\beta$ = 0 and the Risk-Free Rate of Return, RRF. It then slopes upward, passing through the market’s rate of return at a $\beta$= 1. The risk-free rate of return, RRF, is independent of $\beta$, represented by the blue box in the figure. From there one can calculate a company’s required rate of return based on its risk relative to the market overall.
 
 Let’s see how this concept is used in practice.
@@ -3647,6 +4016,32 @@ Consider the ACME company once again, and we want to determine its required ra
     
 
 Using the graph below, a line was drawn from $\beta$=1 and RRF = 3% upward through b=1 and RM=9%. This defines the Security Market Line, SML. ACME has a $\beta$ = 1.5, so we drew a line upwards (the red dashed line) until it intersected the SML. We then drew another line to where it intersects the y-axis, which then indicates RS, ACME’s required rate of return based on its $\beta$ of 1.5. If we had this graph properly scaled, we would know that RS for ACME would be 12%.
+
+```text
+     Required rate of return, RS
+     ^
+    |
+15% |                                               //SML
+    |                                          /////
+    |                                     ACME: beta 1.5 -> RS = 12%
+12% |----------------------------------/////
+    |                               ///  :
+    |                          /////     :
+ 9% |-----------------------///          :
+    |                  ///// :           :
+    |               ///      :           :
+    |          /////         :           :
+    |       ///              :           :
+    |  /////                 :           :
+ 3% |//                      :           :
+    |                        :           :
+    |                        :           :
+    |                        :           :
+    +------------+-----------+-----------+-----------+---> beta
+     0          0.5         1.0         1.5         2.0
+```
+
+**Figure 2.** _Reading ACME's required return off the SML: with RRF = 3%, RM = 9% and beta = 1.5, RS = 3% + 1.5 x (9% - 3%) = 12%._
 
 Of course, we could have just easily calculated ACME’s required rate of return from the equation for RS:
 
