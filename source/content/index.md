@@ -1,7 +1,4 @@
 ---
-title: My GitHub Pages Notebook!
+title: Github Pages
 ---
-
-Hello world!
-
-Write some words here!
+Github Pages notebook.
