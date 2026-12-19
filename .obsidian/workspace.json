@@ -185,11 +185,14 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "github-sync:Sync with Remote": false
     }
   },
   "active": "e7edc04a266cfa6c",
   "lastOpenFiles": [
+    "source/content/Product Cost and Cash Flow Analysis.md",
+    "source/content/Pasted 2026-12-19 at 10.53.52.textClipping",
     "CleanShot 2026-11-28 at 16.51.43.png.md",
     "Attachments/image-4.jpeg",
     "Attachments/image-3.jpeg",
@@ -210,7 +213,6 @@
     "Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L3_The-Income-Statement-The-Basics.pdf",
     "Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L2_Introduction-to-Financial-Statements.pdf",
     "Attachments/Process Group and Knowledge Areas.pdf",
-    "Attachments",
     "Product Cost and Cash Flow Analysis.md",
     "README.md"
   ]
