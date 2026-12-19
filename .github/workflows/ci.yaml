@@ -28,6 +28,8 @@ jobs:
         uses: quartz-community/action@3bece8acc3f94316e0f0962d70d22f98125c52bc # v1.0.2
         with:
           directory: source/content
+          # GitHub Pages paths are case-sensitive; the action would lowercase the repo name
+          base-url: coconootcode.github.io/Obsidian
           output: public
           upload-pages-artifact: false
 
