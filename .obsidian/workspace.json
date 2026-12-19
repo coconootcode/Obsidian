@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "source/content/index.md",
+                "file": "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "Product Cost and Cash Flow Analysis"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "source/content/index.md",
+                "file": "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "source/content/index.md",
+                "file": "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "source/content/index.md",
+                "file": "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,10 +191,11 @@
   },
   "active": "55df993194196002",
   "lastOpenFiles": [
-    "source/content/category-folder/index.md",
-    "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
-    "README.md",
     "source/content/category-folder/Finance/Project Valuation and Capital Budgeting Process.md",
+    "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
+    "source/content/index.md",
+    "source/content/category-folder/index.md",
+    "README.md",
     "source/content/category-folder/Finance",
     "source/content/Finance",
     "source/content/untitled folder",
