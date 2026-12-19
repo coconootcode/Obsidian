@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "source/content/Product Cost and Cash Flow Analysis.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Product Cost and Cash Flow Analysis"
+              "title": "README"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "source/content/Product Cost and Cash Flow Analysis.md",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "source/content/Product Cost and Cash Flow Analysis.md",
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "source/content/Product Cost and Cash Flow Analysis.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,6 +191,15 @@
   },
   "active": "e7edc04a266cfa6c",
   "lastOpenFiles": [
+    "source/content/category-folder/Finance/Project Valuation and Capital Budgeting Process.md",
+    "source/content/category-folder/Finance/Product Cost and Cash Flow Analysis.md",
+    "source/content/category-folder/Finance",
+    "source/content/Finance",
+    "source/content/untitled folder",
+    "source/content/Product Cost and Cash Flow Analysis.md",
+    "source/content/category-folder/Project Valuation and Capital Budgeting Process.md",
+    "source/content/category-folder/Product Cost and Cash Flow Analysis.md",
+    "source/content/Project Valuation and Capital Budgeting Process.md",
     "README.md",
     "Product Cost and Cash Flow Analysis.md",
     "source/content/Attachments/CleanShot 2026-12-10 at 14.49.37.png",
@@ -210,10 +219,6 @@
     "source/content/Attachments/Process Group and Knowledge Areas.pdf",
     "source/content/Attachments/_5793aa4f2c8b433e9849f27dcf98a693_Stakeholder-Analysis-Template.xlsx",
     "source/content/Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L5_Statement-of-Cash-Flows-the-Details.pdf",
-    "source/content/Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L4_Liabilities-and-Shareholder-Equity.pdf",
-    "source/content/Attachments/_02a0453c0e0f4b399b12e8ec50e9d681_EMEA-5023-M1-L5_Statement-of-Cash-Flows-the-Basics.pdf",
-    "source/content/Attachments",
-    "source/content/Product Cost and Cash Flow Analysis.md",
     "CleanShot 2026-11-28 at 16.51.43.png.md"
   ]
 }
